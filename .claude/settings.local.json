@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/Users/nand/Desktop/Gemini hackathon/backend/src/services/__init__.py\")",
+      "Bash(\"/Users/nand/Desktop/Gemini hackathon/backend/src/api/__init__.py\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
